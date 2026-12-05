@@ -1,0 +1,9 @@
+app_id,kind,completed_date,action,action_date,notice_date,notice_form,has_action_statement,has_creditor_name_address,has_ecoa_notice,has_agency,reasons_text,right_to_reasons_disclosed,counteroffer_notice_date,counteroffer_accepted,retain_until,small_volume_creditor
+A-001,application,2026-03-02,approve,2026-03-10,,,,,,,,,,,,n
+A-002,application,2026-03-02,adverse,2026-03-20,2026-04-01,written,y,y,y,y,Income insufficient for the amount requested,n,,,2028-05-01,n
+A-003,application,2026-03-05,counter,2026-03-10,2026-03-12,written,y,y,y,y,,,2026-03-12,n,2028-04-12,n
+A-003,application,2026-03-05,adverse,2026-05-20,2026-06-10,written,y,y,y,y,Insufficient collateral value,n,,,2028-07-10,n
+A-004,existing_account,,adverse,2026-04-01,2026-04-15,written,y,y,y,y,"Delinquent payment history, see the account",n,,,2028-05-15,n
+A-005,application,,adverse_incomplete,2026-04-10,2026-04-20,written,y,y,y,y,Application incomplete: no proof of income,n,,,2028-05-20,n
+A-006,small_business,2026-04-01,adverse,2026-04-20,2026-05-30,oral,,,,,,n,,,2027-05-30,n
+A-007,application,2026-04-01,adverse,2026-04-20,2026-04-25,oral,,,,,,n,,,2028-05-25,y

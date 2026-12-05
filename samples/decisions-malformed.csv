@@ -1,0 +1,2 @@
+app_id,kind,completed_date,action,action_date,notice_date,notice_form,has_action_statement,has_creditor_name_address,has_ecoa_notice,has_agency,reasons_text,right_to_reasons_disclosed,counteroffer_notice_date,counteroffer_accepted,retain_until,small_volume_creditor
+M-001,application,2026-13-01,adverse,2026-03-20,2026-04-01,written,y,y,y,y,Insufficient income,n,,,2028-05-01,n

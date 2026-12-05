@@ -1,0 +1,9 @@
+app_id,kind,completed_date,action,action_date,notice_date,notice_form,has_action_statement,has_creditor_name_address,has_ecoa_notice,has_agency,reasons_text,right_to_reasons_disclosed,counteroffer_notice_date,counteroffer_accepted,retain_until,small_volume_creditor
+B-001,application,2026-03-02,adverse,2026-03-20,2026-04-02,written,y,y,y,y,Insufficient income,n,,,2028-05-02,n
+B-002,application,2026-03-02,adverse,2026-03-15,2026-03-20,written,y,y,y,n,Failed internal standards,n,,,2028-04-20,n
+B-003,application,2026-03-02,adverse,2026-03-05,2026-03-10,oral,,,,,,n,,,2028-04-10,n
+B-004,existing_account,,adverse,2026-04-01,2026-05-15,written,y,y,y,y,,n,,,2028-06-15,n
+B-005,application,2026-03-05,counter,2026-03-10,2026-03-12,written,y,y,y,y,,,2026-03-12,n,2028-04-12,n
+B-005,application,2026-03-05,adverse,2026-06-01,2026-06-11,written,y,y,y,y,Insufficient collateral value,n,,,2028-07-11,n
+B-006,application,2026-03-02,adverse,2026-03-15,2026-03-20,written,y,y,y,y,Insufficient income,n,,,2028-03-20,n
+B-007,small_business,2026-04-01,adverse,2026-04-20,2026-04-30,oral,,,,,,n,,,2027-04-29,n
